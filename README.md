@@ -20,4 +20,4 @@ Eco-Friendly Theme: Uses green tones and nature-inspired elements to reflect the
 
 # Check out the page
 
-Click [https://lnkd.in/g_nBYTS5] here to visit my Greeden website
+Click [https://abuthakeer-abu.github.io/Greenden-Tailwind/] here to visit my Greeden website
